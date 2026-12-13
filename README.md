@@ -18,6 +18,10 @@ The skill references still contain older portrait/2K and user-supplied-voice lan
 - `requirements*.txt` — pinned Python dependencies for Whisper/audio and Kokoro runtime installation.
 - `docs/` — portability/setup and licensing notes.
 
+## Original videos and production folders
+
+The original video samples and production folders are stored in Google Drive, separate from this engine repository. [Open the RicksClips video and project folder](https://drive.google.com/drive/folders/1MEyUSIvdAYRBhhfxzW1RCblX4SIXkoJE?usp=drive_link). Large media and completed projects are intentionally not copied into or tracked by GitHub.
+
 ## Prerequisites
 
 On Windows, install or verify these yourself before running setup:
